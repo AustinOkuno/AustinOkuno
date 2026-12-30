@@ -1,6 +1,6 @@
 ### Hi, I'm Austin
 
-Computer Science student at UTSA (graduating Dec 2028) building real-time data systems: streaming ingestion, data validation, and anomaly detection. Looking for Summer 2027 software engineering internships in Texas or remote.
+Computer Science student at UTSA building real-time data systems: streaming ingestion, data validation, and anomaly detection. Looking for Summer 2027 software engineering internships in Texas or remote.
 
 **Projects**
 
